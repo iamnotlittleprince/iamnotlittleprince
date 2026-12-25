@@ -1,7 +1,7 @@
 <!-- Replace YOUR_USERNAME, YOUR_NAME, YOUR_LINKEDIN and YOUR_EMAIL -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,100:2c5364&height=180&section=header&text=YOUR_NAME&fontColor=ffffff&fontSize=48&desc=Full%20Stack%20Developer&descAlignY=75" width="100%" />
+  <img src="/home/alexander/Imagens/Versão noturna.png" width="300" />
 </p>
 
 ## 🎯 About Me
