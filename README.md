@@ -66,15 +66,5 @@ public class Developer
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,js,ts,html,css,react,nextjs,nodejs,express,mongodb,mysql,tailwind,git,github,vscode,figma&perline=10" />
-</p>
-
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_USERNAME&theme=tokyonight" width="100%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=YOUR_USERNAME&theme=tokyonight" width="49%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=YOUR_USERNAME&theme=tokyonight" width="49%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=YOUR_USERNAME&theme=tokyonight" width="49%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=YOUR_USERNAME&theme=tokyonight&utcOffset=-3" width="49%" />
+  <img src="https://skillicons.dev/icons?i=windows, linux, arch, ubuntu, bash, powershell, dotnet, cs, react, js, py, php, html, css, bootstrap, laravel, mysql, postgres, git, github, azure, visualstudio, vscode, docker, npm, notion&perline=10" />
 </p>
