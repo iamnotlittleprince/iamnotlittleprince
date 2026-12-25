@@ -17,51 +17,24 @@ public class Developer
         "business intelligence (BI) dashboards",
     ];
         
-    public string[] Learning => [
-        "C#", 
-        ".NET Ecosystem", 
-        "HTML & CSS",
-        "API's",
-        "Data Structures & Modeling", 
-        "Operating Systems",
-        "System Design",
-        "System Archteture",
-    ];
+    public string[] Learning => ["C#", ".NET Ecosystem", "HTML & CSS","API's","Data Structures & Modeling", "Operating Systems","System Design", "System Architecture"];
 
     public Dictionary<string, string[]> TechStack => new()
     {
-        ["Frontend"] = [
-            "HTML & CSS", 
-            "CSS, React",
-            "Javascript",
-        ],
-        ["Backend"]  = [
-            "C#", 
-            "ASP.NET Core",
-            "Pyhton",
-            "PHP",
-        ],
-        ["Database"] = [
-            "MySQL",
-            "PostgreSQL",
-            "Data Modeling";
-        ],
-        ["Frameworks & Libraries"] = [
-            "CSS, React",
-            "CSS & JS, Bootstrap",
-            "CSS, Materialize",
-            ".NET, ASP.NET Core",
-            "PHP, Laravel",
-            "Python, Pandas",
-        ],
+        ["Frontend"] = ["HTML & CSS",  "CSS, React","Javascript"],
+        ["Backend"]  = ["C#", "ASP.NET Core","Pyhton","PHP"],
+        ["Database"] = ["MySQL","PostgreSQL","Data Modeling"],
+        ["Frameworks & Libraries"] = ["CSS, React","CSS & JS, Bootstrap","CSS, Materialize",".NET, ASP.NET Core", "PHP, Laravel","Python, Pandas"],
     };
 }
 ```
 
 ## 📬 Connect With Me
 
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Iamnotlittleprince/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)]([https://linkedin.com/in/YOUR_LINKEDIN](https://www.linkedin.com/in/alexander-longo-4149a5323/))
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alexander.m.longo02@gmail.com)
+[![Outlook](https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge)](mailto:alexander.longo@hotmail.com)
 
 ## 🛠️ Tech Stack
 
