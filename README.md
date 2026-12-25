@@ -2,8 +2,6 @@
 
 **`FullStack Developer`**
 
-<br>
-
 <img width="1200" height="300" alt="GitHub noturno (faixa)" src="https://github.com/user-attachments/assets/3bdf9075-d744-48f6-bccb-97f1d9e6e30b" />
 &nbsp
 <p align="left">
@@ -34,48 +32,59 @@
 
 ## 🎯 About Me
 
+<table>
+<tr>
+<td width="45%" valign="top">
+
 ```csharp
 public class Developer
 {
     public string Name => "Alexander Longo";
-    public int Age => "18";
-    public string Ongoing Bachelor’s Degree => "Computing Science"
+    public int Age => 18;
+    public string Degree => "Computer Science (in progress)";
     public string Role => "Student | Full Stack Developer";
     public string Location => "Brazil 🇧🇷";
 
     public string[] Building => [
         "Full Stack Projects",
-        "SQL & NOSQL Databases",
-        "business intelligence (BI) dashboards",
+        "SQL & NoSQL Databases",
+        "Business Intelligence (BI) Dashboards"
     ];
-        
+
     public string[] Learning => [
-        "C#", 
-        ".NET Ecosystem", 
+        "C#",
+        ".NET Ecosystem",
         "HTML & CSS",
-        "API's",
-        "Data Structures & Modeling", 
+        "APIs",
+        "Data Structures & Modeling",
         "Operating Systems",
-        "System Design", 
+        "System Design",
         "System Architecture"
     ];
 
     public Dictionary<string, string[]> TechStack => new()
     {
-        ["Frontend"] = ["HTML & CSS",  "CSS, React","Javascript"],
-        ["Backend"]  = ["C#", "ASP.NET Core","Pyhton","PHP"],
-        ["Database"] = ["MySQL","PostgreSQL","Data Modeling"],
+        ["Frontend"] = ["HTML", "CSS", "JavaScript", "React"],
+        ["Backend"] = ["C#", "Python", "PHP"],
+        ["Database"] = ["MySQL", "PostgreSQL", "Data Modeling"],
         ["Frameworks & Libraries"] = [
-            "CSS, React",
-            "CSS & JS, Bootstrap",
-            "CSS, Materialize",
-            ".NET, ASP.NET Core", 
-            "PHP, Laravel",
-            "Python, Pandas"
-        ],
+            "ASP.NET Core",
+            "Laravel",
+            "Bootstrap",
+            "Materialize",
+            "Pandas"
+        ]
     };
 }
 ```
+<br>
+
+> *"We can only see a short distance ahead, but we can see plenty there that needs to be done"*
+> — Alan Turing
+
+<br>
+</tr>
+</table>
 <br>
 
 ## 📬 Connect With Me
@@ -91,4 +100,26 @@ public class Developer
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=windows,linux,arch,ubuntu,bash,powershell,dotnet,cs,react,js,py,php,html,css,bootstrap,laravel,mysql,postgres,git,github,azure,visualstudio,vscode,docker,npm,notion&perline=20" />
+</p>
+
+<br>
+
+### 📊 Estatísticas
+
+<p align="center">
+  <img 
+    align="left" 
+    alt="GitHub Stats" 
+    height="200" 
+    style="padding-right: 10px;" 
+    src="https://github-readme-stats.vercel.app/api?username=iamnotlittleprince&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
+  />
+
+<img 
+      align="left" 
+      alt="GitHub Stats" 
+      height="200" 
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamnotlittleprince&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
+  />
+
 </p>
