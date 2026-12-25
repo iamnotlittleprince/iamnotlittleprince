@@ -9,17 +9,25 @@
         <img 
             alt="Github Stars" 
             title="All Stars" 
-            src="https://custom-icon-badges.demolab.com/github/stars/iamnotlittleprince?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
+            src="https://custom-icon-badges.demolab.com/github/stars/iamnotlittleprince?color=04385f&style=for-the-badge&labelColor=18699e&logo=star&label=Stars"
         />
     </a>
     <a href="https://github.com/iamnotlittleprincetab=followers">
         <img 
             alt="Followers" 
             title="Follow me on GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/followers/iamnotlittleprince?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
+            src="https://custom-icon-badges.demolab.com/github/followers/iamnotlittleprince?color=424934&labelColor=8a854a&style=for-the-badge&logo=github&label=Followers&logoColor=white"
+        />
+    </a>
+       <a href="https://github.com/iamnotlittleprince?tab=repositories">
+        <img
+            alt="Repositories"
+            title="Public repositories"
+            src="https://custom-icon-badges.demolab.com/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fiamnotlittleprince&query=%24.public_repos&label=Repositories&logo=repo&logoColor=white&style=for-the-badge&color=97c7c8&labelColor=7fe3f0"
         />
     </a>
 </p>
+
 
 ## 🎯 About Me
 
