@@ -37,8 +37,10 @@
 ```csharp
 public class Developer
 {
-    public string Name => "Alexander";
-    public string Role => "Full Stack Developer";
+    public string Name => "Alexander Longo";
+    public int Age => "18";
+    public string Ongoing Bachelor’s Degree => "Computing Science"
+    public string Role => "Student | Full Stack Developer";
     public string Location => "Brazil 🇧🇷";
 
     public string[] Building => [
