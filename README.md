@@ -1,6 +1,6 @@
 <!-- Replace YOUR_USERNAME, YOUR_NAME, YOUR_LINKEDIN and YOUR_EMAIL -->
 
-<img src="./Versão noturna.png" width="100%" />
+<img width="1200" height="600" alt="Versão noturna" src="https://github.com/user-attachments/assets/7ce2f517-965f-4b9b-8a65-c4bf9c476d3b"/>
 
 ## 🎯 About Me
 
