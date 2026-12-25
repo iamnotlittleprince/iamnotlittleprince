@@ -17,14 +17,30 @@ public class Developer
         "business intelligence (BI) dashboards",
     ];
         
-    public string[] Learning => ["C#", ".NET Ecosystem", "HTML & CSS","API's","Data Structures & Modeling", "Operating Systems","System Design", "System Architecture"];
+    public string[] Learning => [
+        "C#", 
+        ".NET Ecosystem", 
+        "HTML & CSS",
+        "API's",
+        "Data Structures & Modeling", 
+        "Operating Systems",
+        "System Design", 
+        "System Architecture"
+    ];
 
     public Dictionary<string, string[]> TechStack => new()
     {
         ["Frontend"] = ["HTML & CSS",  "CSS, React","Javascript"],
         ["Backend"]  = ["C#", "ASP.NET Core","Pyhton","PHP"],
         ["Database"] = ["MySQL","PostgreSQL","Data Modeling"],
-        ["Frameworks & Libraries"] = ["CSS, React","CSS & JS, Bootstrap","CSS, Materialize",".NET, ASP.NET Core", "PHP, Laravel","Python, Pandas"],
+        ["Frameworks & Libraries"] = [
+            "CSS, React",
+            "CSS & JS, Bootstrap",
+            "CSS, Materialize",
+            ".NET, ASP.NET Core", 
+            "PHP, Laravel",
+            "Python, Pandas"
+        ],
     };
 }
 ```
