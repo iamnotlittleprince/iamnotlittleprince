@@ -1,8 +1,6 @@
 <!-- Replace YOUR_USERNAME, YOUR_NAME, YOUR_LINKEDIN and YOUR_EMAIL -->
 
-<p align="center">
-  <img src="/home/alexander/Imagens/Versão noturna.png" width="300" />
-</p>
+<img src="./Versão noturna.png" width="100%" />
 
 ## 🎯 About Me
 
