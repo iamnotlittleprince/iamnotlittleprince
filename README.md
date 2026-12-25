@@ -66,5 +66,5 @@ public class Developer
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=windows,linux,arch,ubuntu,bash,powershell,dotnet,cs,react,js,ts,py,php,html,css,bootstrap,laravel,mysql,postgres,git,github,azure,visualstudio,vscode,docker,npm,notion&perline=9" />
+  <img src="https://skillicons.dev/icons?i=windows,linux,arch,ubuntu,bash,powershell,dotnet,cs,react,js,py,php,html,css,bootstrap,laravel,mysql,postgres,git,github,azure,visualstudio,vscode,docker,npm,notion&perline=15" />
 </p>
