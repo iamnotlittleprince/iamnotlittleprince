@@ -7,18 +7,53 @@
 ```csharp
 public class Developer
 {
-    public string Name => "YOUR_NAME";
+    public string Name => "Alexander";
     public string Role => "Full Stack Developer";
     public string Location => "Brazil 🇧🇷";
 
-    public string[] Building => ["Full Stack Projects"];
-    public string[] Learning => ["C#", ".NET", "Data Structures", "System Design"];
+    public string[] Building => [
+        "Full Stack Projects",
+        "SQL & NOSQL Databases",
+        "business intelligence (BI) dashboards",
+    ];
+        
+    public string[] Learning => [
+        "C#", 
+        ".NET Ecosystem", 
+        "HTML & CSS",
+        "API's",
+        "Data Structures & Modeling", 
+        "Operating Systems",
+        "System Design",
+        "System Archteture",
+    ];
 
     public Dictionary<string, string[]> TechStack => new()
     {
-        ["Frontend"] = ["React", "Tailwind"],
-        ["Backend"]  = ["C#", "ASP.NET Core"],
-        ["Database"] = ["SQL Server", "MySQL"]
+        ["Frontend"] = [
+            "HTML & CSS", 
+            "CSS, React",
+            "Javascript",
+        ],
+        ["Backend"]  = [
+            "C#", 
+            "ASP.NET Core",
+            "Pyhton",
+            "PHP",
+        ],
+        ["Database"] = [
+            "MySQL",
+            "PostgreSQL",
+            "Data Modeling";
+        ],
+        ["Frameworks & Libraries"] = [
+            "CSS, React",
+            "CSS & JS, Bootstrap",
+            "CSS, Materialize",
+            ".NET, ASP.NET Core",
+            "PHP, Laravel",
+            "Python, Pandas",
+        ],
     };
 }
 ```
