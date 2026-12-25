@@ -1,6 +1,6 @@
 <!-- Replace YOUR_USERNAME, YOUR_NAME, YOUR_LINKEDIN and YOUR_EMAIL -->
 
-<img width="1200" height="600" alt="Versão noturna" src="https://github.com/user-attachments/assets/7ce2f517-965f-4b9b-8a65-c4bf9c476d3b"/>
+<img width="1200" height="300" alt="GitHub noturno (faixa)" src="https://github.com/user-attachments/assets/3bdf9075-d744-48f6-bccb-97f1d9e6e30b" />
 
 ## 🎯 About Me
 
@@ -60,8 +60,8 @@ public class Developer
 
 ## 📬 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/YOUR_LINKEDIN)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)]([https://linkedin.com/in/YOUR_LINKEDIN](https://www.linkedin.com/in/alexander-longo-4149a5323/))
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alexander.m.longo02@gmail.com)
 
 ## 🛠️ Tech Stack
 
