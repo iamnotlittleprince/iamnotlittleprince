@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="470" viewBox="0 0 800 470" font-family="Segoe UI, Arial, sans-serif">
+<rect x="10" y="10" width="385" height="355" rx="8" fill="#0b0d12" stroke="#d0d7de"/>
+<rect x="405" y="10" width="385" height="355" rx="8" fill="#0b0d12" stroke="#d0d7de"/>
+<rect x="10" y="375" width="780" height="85" rx="8" fill="#0b0d12" stroke="#d0d7de"/>
+<text x="30" y="42" fill="#00e6a8" font-size="14" text-anchor="start">Language radar</text>
+<text x="425" y="42" fill="#00e6a8" font-size="14" text-anchor="start">Top languages</text>
+<polygon points="202.0,171.2 225.8,195.0 202.0,218.8 178.2,195.0" fill="none" fill-opacity="0.25" stroke="#3a3f47" stroke-width="1.5"/>
+<polygon points="202.0,147.5 249.5,195.0 202.0,242.5 154.5,195.0" fill="none" fill-opacity="0.25" stroke="#3a3f47" stroke-width="1.5"/>
+<polygon points="202.0,123.8 273.2,195.0 202.0,266.2 130.8,195.0" fill="none" fill-opacity="0.25" stroke="#3a3f47" stroke-width="1.5"/>
+<polygon points="202.0,100.0 297.0,195.0 202.0,290.0 107.0,195.0" fill="none" fill-opacity="0.25" stroke="#3a3f47" stroke-width="1.5"/>
+<polygon points="202.0,100.0 293.6,195.0 202.0,254.9 178.7,195.0" fill="#00e6a8" fill-opacity="0.25" stroke="#00e6a8" stroke-width="1.5"/>
+<text x="202" y="84" fill="#e6edf3" font-size="12" text-anchor="middle">PHP</text>
+<text x="317" y="199" fill="#e6edf3" font-size="12" text-anchor="start">JavaScript</text>
+<text x="202" y="314" fill="#e6edf3" font-size="12" text-anchor="middle">CSS</text>
+<text x="87" y="199" fill="#e6edf3" font-size="12" text-anchor="end">HTML</text>
+<text x="30" y="345" fill="#e6edf3" font-size="11" text-anchor="start">Code share by language, square root scale</text>
+<rect x="425.0" y="62" width="144.5" height="8" fill="#4F5D95"/>
+<rect x="569.5" y="62" width="134.4" height="8" fill="#f1e05a"/>
+<rect x="703.9" y="62" width="57.4" height="8" fill="#663399"/>
+<rect x="761.3" y="62" width="8.7" height="8" fill="#e34c26"/>
+<circle cx="431" cy="103" r="6" fill="#4F5D95"/>
+<text x="447" y="108" fill="#e6edf3" font-size="14" text-anchor="start">PHP</text>
+<text x="770" y="108" fill="#00e6a8" font-size="14" text-anchor="end">41.3%</text>
+<rect x="425" y="120" width="345" height="4" fill="#22262e"/>
+<rect x="425" y="120" width="345.0" height="4" fill="#4F5D95"/>
+<circle cx="431" cy="158" r="6" fill="#f1e05a"/>
+<text x="447" y="163" fill="#e6edf3" font-size="14" text-anchor="start">JavaScript</text>
+<text x="770" y="163" fill="#00e6a8" font-size="14" text-anchor="end">38.4%</text>
+<rect x="425" y="175" width="345" height="4" fill="#22262e"/>
+<rect x="425" y="175" width="320.9" height="4" fill="#f1e05a"/>
+<circle cx="431" cy="213" r="6" fill="#663399"/>
+<text x="447" y="218" fill="#e6edf3" font-size="14" text-anchor="start">CSS</text>
+<text x="770" y="218" fill="#00e6a8" font-size="14" text-anchor="end">16.4%</text>
+<rect x="425" y="230" width="345" height="4" fill="#22262e"/>
+<rect x="425" y="230" width="136.9" height="4" fill="#663399"/>
+<circle cx="431" cy="268" r="6" fill="#e34c26"/>
+<text x="447" y="273" fill="#e6edf3" font-size="14" text-anchor="start">HTML</text>
+<text x="770" y="273" fill="#00e6a8" font-size="14" text-anchor="end">2.5%</text>
+<rect x="425" y="285" width="345" height="4" fill="#22262e"/>
+<rect x="425" y="285" width="20.7" height="4" fill="#e34c26"/>
+<text x="425" y="345" fill="#e6edf3" font-size="11" text-anchor="start">updated on 2026-12-25</text>
+<text x="30" y="405" fill="#e6edf3" font-size="12" text-anchor="start">Repositories</text>
+<text x="30" y="440" fill="#00e6a8" font-size="22" text-anchor="start">5</text>
+<text x="225" y="405" fill="#e6edf3" font-size="12" text-anchor="start">Commits in the last year</text>
+<text x="225" y="440" fill="#00e6a8" font-size="22" text-anchor="start">51</text>
+<text x="420" y="405" fill="#e6edf3" font-size="12" text-anchor="start">Pull requests</text>
+<text x="420" y="440" fill="#00e6a8" font-size="22" text-anchor="start">0</text>
+<text x="615" y="405" fill="#e6edf3" font-size="12" text-anchor="start">Stars received</text>
+<text x="615" y="440" fill="#00e6a8" font-size="22" text-anchor="start">1</text>
+</svg>
