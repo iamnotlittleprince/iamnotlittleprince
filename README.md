@@ -87,10 +87,19 @@ public class Developer
 
 ## 🛠️ Tech Stack
 
+<br>
+
+| Área | Ferramentas |
+| :-- | :-- |
+| **Back-end** |<img src="https://skillicons.dev/icons?i=cs,js,py,php,laravel&perline=20" /> |
+| **Front-end** |<img src="https://skillicons.dev/icons?i=react,js,html,css,bootstrap,&perline=20" /> |
+| **Python & Análise** | <img src="https://skillicons.dev/icons?i=windows,linux,arch,ubuntu,bash,powershell,dotnet,cs,react,js,py,php,html,css,bootstrap,laravel,mysql,postgres,git,github,azure,visualstudio,vscode,docker,npm,notion&perline=20" />|
+| **IA Aplicada** | ![RAG](https://img.shields.io/badge/RAG-6370EF?style=for-the-badge) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI-000000?style=for-the-badge) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white) |
+| **Cloud & Git** | ![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-F80000?style=for-the-badge) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) |
+| **Design & Front-end** | ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) |
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=windows,linux,arch,ubuntu,bash,powershell,dotnet,cs,react,js,py,php,html,css,bootstrap,laravel,mysql,postgres,git,github,azure,visualstudio,vscode,docker,npm,notion&perline=20" />
-</p>
+  
 
 <br>
 
