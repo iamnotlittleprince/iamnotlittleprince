@@ -127,7 +127,9 @@ public class Developer
 <summary><b>Cursos complementares</b></summary>
 <br>
 
-**Alura:** | Trilha • Alura: Excel - 48h | Trilha • Alura: Praticando Excel - 24h  | 
+**Alura:** | Trilha • Alura: Excel - 48h | Trilha • Alura: Praticando Excel - 24h | 
+**Fundação Bradesco:** | Inclusividade | Trilha • Microsoft Word 2016 - Avançado | Trilha • Microsoft Excel 2016 - Avançado
+**Cambridge University Press & Assessment :** | Michigan English Test |
 </details>
 
 ## 🎲 Curiosities
