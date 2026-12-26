@@ -114,7 +114,7 @@ public class Developer
   <img src="./stats.svg" width="100%" />
 </p>
 
-## 🏅 Certification & Academic Background
+## 🏅 Professional Development & Certifications
 
 <br>
 
@@ -124,12 +124,12 @@ public class Developer
 <br>
 
 <details>
-<summary><b>Cursos complementares</b></summary>
+<summary><b>Continuing Education</b></summary>
 <br>
 
 **Alura:** | Trilha • Alura: Excel - 48h | Trilha • Alura: Praticando Excel - 24h | 
 <br>
-**Fundação Bradesco:** | Inclusividade | Trilha • Microsoft Word 2016 - Avançado | Trilha • Microsoft Excel 2016 - Avançado
+**Fundação Bradesco:** | Inclusividade | Trilha • Microsoft Word 2016 - Avançado | Trilha • Microsoft Excel 2016 - Avançado |
 <br>
 **Cambridge University Press & Assessment :** | Michigan English Test |
 </details>
