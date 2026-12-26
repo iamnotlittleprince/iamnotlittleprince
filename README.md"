@@ -64,18 +64,21 @@ public class Developer
     public string Name => "Alexander Longo";
     public int Age => 18;
     public string Degree => "Computer Science (in progress)";
-    public string Role => "Student | Full Stack Developer";
+    public string Role => "Student | IT Support trainee";
+    public string Goal => "Full Stack Developer";
     public string Location => "Brazil 🇧🇷";
 
-    public string[] Building => [ "Full Stack Projects","SQL & NoSQL Databases", "Business Intelligence (BI) Dashboards" ];
+    public string[] Building => [ "Full Stack Projects","SQL & NoSQL Databases", "BI Dashboards" ];
 
-    public string[] Learning => ["C#",".NET Ecosystem","HTML & CSS","APIs","Data Structures & Modeling","Operating Systems", "System Design" ];
+    public string[] Learning => ["Back-end","Front-end","Data Modeling & Database", "DevOps", "System Design" ];
 
     public Dictionary<string, string[]> TechStack => new()
     {
+        ["Backend"] = ["C#", "Javascript", "Python", "PHP"],
         ["Frontend"] = ["HTML", "CSS", "JavaScript", "React"],
-        ["Backend"] = ["C#", "Python", "PHP"],
-        ["Database"] = ["MySQL", "PostgreSQL", "Data Modeling"],
+        ["Database"] = ["Data Modeling (3NF)", "SQL", "MySQL", "PostgreSQL"],
+        ["DevOps"] = ["ASP.NET Core", "Django REST", "RabbitMQ", "OAuth 2.0", "JWT",  "Docker", "GitHub"]
+        ["System Design"] = ["C4 Model", "draw.io"]
         ["Frameworks & Libraries"] = ["ASP.NET Core","Laravel","Bootstrap","Materialize","Pandas"]
     };
 }
