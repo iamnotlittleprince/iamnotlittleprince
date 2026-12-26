@@ -131,3 +131,41 @@ public class Developer
 **Alura:** | Trilha • Alura: Excel - 48h | Trilha • Alura: Praticando Excel - 24h  | 
 </details>
 
+## 🎲 Curiosities
+
+<br>
+
+```ts
+interface Curiosities {
+  origin: string;
+  superpower: string;
+  howILearn: string;
+  languages: Record<"portuguese" | "english", string>;
+  hobbies: string[];
+}
+
+const curiosities: Curiosities = {
+  origin: "High school diploma and technical degree in IT",
+  superpower: "Solving brain teasers and finding real solutions with solid system design",
+  howILearn: "Understanding how each block works, from hardware to software",
+  languages: {
+    portuguese: "Native",
+    english: "Advanced (C1)",
+  },
+  hobbies: ["Reading long books", "Drawing fantastic creatures", "Playing my guitar"],
+};
+```
+
+<br>
+
+## 🐍 Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamnotlittleprince/iamnotlittleprince/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iamnotlittleprince/iamnotlittleprince/output/snake.svg" />
+  <img alt="Animation of a snake running on a graphic of contributions on GitHub" src="https://raw.githubusercontent.com/iamnotlittleprince/iamnotlittleprince/output/snake.svg" />
+</picture>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:6370EF,100:1E1B4B&section=footer" alt="" width="100%" />
+</p>
