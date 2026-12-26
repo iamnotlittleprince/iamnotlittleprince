@@ -160,9 +160,9 @@ const curiosities: Curiosities = {
 ## 🐍 Contributions
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamnotlittleprince/iamnotlittleprince/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iamnotlittleprince/iamnotlittleprince/output/snake.svg" />
-  <img alt="Snake animation over my GitHub contribution graph" src="https://raw.githubusercontent.com/iamnotlittleprince/iamnotlittleprince/output/snake.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamnotlittleprince/iamnotlittleprince/output/snake-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iamnotlittleprince/iamnotlittleprince/output/snake.svg?v=2" />
+  <img alt="Snake animation over my GitHub contribution graph" src="https://raw.githubusercontent.com/iamnotlittleprince/iamnotlittleprince/output/snake.svg?v=2" width="100%" />
 </picture>
 
 <p align="center">
