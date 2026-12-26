@@ -48,19 +48,15 @@
     </a>
 </p>
 
-
-
-<br>
-
+## 🎯 About Me
 
 **`FullStack Developer`**
 
+I'm have a truly passion for technology and built things as a developer, combining stacks as C# and ASP.NET with HTML and CSS, I learn and experience in building Systems and Softwares not as only the coding, but the decisions about System Design and it's architecture.
+<br>
+Nowadays I currently pursuing a degree in **Computing Science**, with work with MS365 and Cloud support and the time off keep learning more about all the cycle life of a Software as it **Design, Code and Deploy**, traveling between **Developing, Infrastructure and Devops**.
 
-## 🎯 About Me
-
-<table>
-<tr>
-<td width="35%" valign="top">
+<br>
 
 ```csharp
 public class Developer
@@ -71,50 +67,23 @@ public class Developer
     public string Role => "Student | Full Stack Developer";
     public string Location => "Brazil 🇧🇷";
 
-    public string[] Building => [
-        "Full Stack Projects",
-        "SQL & NoSQL Databases",
-        "Business Intelligence (BI) Dashboards"
-    ];
+    public string[] Building => [ "Full Stack Projects","SQL & NoSQL Databases", "Business Intelligence (BI) Dashboards" ];
 
-    public string[] Learning => [
-        "C#",
-        ".NET Ecosystem",
-        "HTML & CSS",
-        "APIs",
-        "Data Structures & Modeling",
-        "Operating Systems",
-        "System Design",
-        "System Architecture"
-    ];
+    public string[] Learning => ["C#",".NET Ecosystem","HTML & CSS","APIs","Data Structures & Modeling","Operating Systems", "System Design" ];
 
     public Dictionary<string, string[]> TechStack => new()
     {
         ["Frontend"] = ["HTML", "CSS", "JavaScript", "React"],
         ["Backend"] = ["C#", "Python", "PHP"],
         ["Database"] = ["MySQL", "PostgreSQL", "Data Modeling"],
-        ["Frameworks & Libraries"] = [
-            "ASP.NET Core",
-            "Laravel",
-            "Bootstrap",
-            "Materialize",
-            "Pandas"
-        ]
+        ["Frameworks & Libraries"] = ["ASP.NET Core","Laravel","Bootstrap","Materialize","Pandas"]
     };
 }
 ```
 <br>
 
-> *"We can only see a short distance ahead, but we can see plenty there that needs to be done"*
-> — Alan Turing
-
-<br>
-</tr>
-</table>
-<br>
-<br>
-
 ## 🛠️ Tech Stack
+
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=windows,linux,arch,ubuntu,bash,powershell,dotnet,cs,react,js,py,php,html,css,bootstrap,laravel,mysql,postgres,git,github,azure,visualstudio,vscode,docker,npm,notion&perline=20" />
@@ -127,3 +96,27 @@ public class Developer
 <p align="center">
   <img src="./stats.svg" width="100%" />
 </p>
+
+## 🏅 Certificação e formação
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Oracle_Cloud_Infrastructure-AI_Foundations_Associate-F80000?style=for-the-badge&labelColor=312D2A" alt="Oracle Cloud Infrastructure AI Foundations Associate" />
+  <br>
+  <sub>Exame 1Z0-1122-26 · certificada em outubro de 2026</sub>
+</p>
+
+- 🎓 **Tecnólogo em Data Science** · FIAP · 2025 – 2027 (em andamento)
+- 🎓 **Bacharel em Comunicação Social – Publicidade e Propaganda** · Universidade Presbiteriana Mackenzie · 2018 – 2022
+- 🎓 **Técnico em Informática para Internet** · Etec Poá · 2014 – 2015
+
+<details>
+<summary><b>Cursos complementares</b></summary>
+<br>
+
+- **Alura:** Praticando SQL (consultas e operadores lógicos) · Modelagem de Banco de Dados Relacional · Python (primeiros passos, funções e estruturas de dados, APIs com Requests) · Streamlit: dashboard interativo · Flash Skills: RAG e Agentes de IA
+- **IBM / Coursera:** Introduction to Data Analytics · Excel Basics for Data Analysis
+- **Design e UX:** UX/UI: Fundamentos para o Design de Interface (USP / Coursera) · User Interface & Interaction (Senac)
+- **Em andamento (Alura):** Estatística com Python · PySpark e Databricks · Azure Data Lake · Arquiteturas RAG com LLMs · LangChain: Técnicas Avançadas de RAG
+
+</details>
+
