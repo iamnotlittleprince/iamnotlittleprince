@@ -22,6 +22,8 @@
 
 ---
 
+<br>
+
 <p align="center">
     <a href="https://github.com/iamnotlittleprince">
         <img 
@@ -58,7 +60,7 @@
 
 <table>
 <tr>
-<td width="45%" valign="top">
+<td width="35%" valign="top">
 
 ```csharp
 public class Developer
