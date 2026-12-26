@@ -1,4 +1,5 @@
 <p align="center">
+  <img width="1200" height="300" alt="Banner de perfil do GitHub" src="https://github.com/user-attachments/assets/6798729f-ae46-4cb9-aaf6-a8b59915af58" />
 </p>
 
 <p align="center">
@@ -17,7 +18,7 @@
             src="https://custom-icon-badges.demolab.com/github/stars/iamnotlittleprince?color=04385f&style=for-the-badge&labelColor=18699e&logo=star&label=Stars"
         />
     </a>
-    <a href="https://github.com/iamnotlittleprincetab=followers">
+    <a href="https://github.com/iamnotlittleprince?tab=followers">
         <img 
             alt="Followers" 
             title="Follow me on GitHub" 
