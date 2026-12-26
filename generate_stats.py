@@ -27,7 +27,7 @@ def text(x, y, value, color="#e6edf3", size=14, anchor="start"):
 
 
 def box(x, y, w, h):
-    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="8" fill="#0b0d12" stroke="#d0d7de"/>'
+    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="8" fill="#07162b" stroke="#2c6e8f"/>'
 
 
 def render(user):
@@ -40,7 +40,7 @@ def render(user):
             colors[name] = edge["node"]["color"] or "#888888"
     top = sorted(sizes.items(), key=lambda item: item[1], reverse=True)[:4]
     total = sum(sizes.values()) or 1
-    green = "#00e6a8"
+    green = "#5ad1f0"
 
     out = ['<svg xmlns="http://www.w3.org/2000/svg" width="800" height="470" viewBox="0 0 800 470" font-family="Segoe UI, Arial, sans-serif">',
            box(10, 10, 385, 355), box(405, 10, 385, 355), box(10, 375, 780, 85),
@@ -57,7 +57,7 @@ def render(user):
 
     if len(top) >= 3:
         for level in range(1, 5):
-            out.append(polygon([radius * level / 4] * len(top), "none", "#3a3f47"))
+            out.append(polygon([radius * level / 4] * len(top), "none", "#1c3552"))
         biggest = top[0][1]
         out.append(polygon([radius * math.sqrt(s / biggest) for _, s in top], green, green))
         for i, (name, _) in enumerate(top):
@@ -80,7 +80,7 @@ def render(user):
         pct = 100 * size / total
         out += [f'<circle cx="431" cy="{y - 5}" r="6" fill="{colors[name]}"/>',
                 text(447, y, name), text(770, y, f"{pct:.1f}%", green, anchor="end"),
-                f'<rect x="425" y="{y + 12}" width="345" height="4" fill="#22262e"/>',
+                f'<rect x="425" y="{y + 12}" width="345" height="4" fill="#1c3552"/>',
                 f'<rect x="425" y="{y + 12}" width="{345 * size / top[0][1]:.1f}" height="4" fill="{colors[name]}"/>']
     out.append(text(425, 345, f"updated on {datetime.date.today()}", size=11))
 
