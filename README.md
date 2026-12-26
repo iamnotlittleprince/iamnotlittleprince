@@ -20,22 +20,21 @@
 
 </div>
 
-**`FullStack Developer`**
+---
 
-
-<p align="left">
+<p align="center">
     <a href="https://github.com/iamnotlittleprince">
         <img 
             alt="Github Stars" 
             title="All Stars" 
-            src="https://custom-icon-badges.demolab.com/github/stars/iamnotlittleprince?color=04385f&style=for-the-badge&labelColor=18699e&logo=star&label=Stars"
+            src="https://custom-icon-badges.demolab.com/github/stars/iamnotlittleprince?color=1d3224&style=for-the-badge&labelColor=424934&logo=star&label=Stars"
         />
     </a>
     <a href="https://github.com/iamnotlittleprince?tab=followers">
         <img 
             alt="Followers" 
             title="Follow me on GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/followers/iamnotlittleprince?color=424934&labelColor=8a854a&style=for-the-badge&logo=github&label=Followers&logoColor=white"
+            src="https://custom-icon-badges.demolab.com/github/followers/iamnotlittleprince?color=755a37&labelColor=cea46d&style=for-the-badge&logo=github&label=Followers&logoColor=white"
         />
     </a>
        <a href="https://github.com/iamnotlittleprince?tab=repositories">
@@ -47,7 +46,13 @@
     </a>
 </p>
 
+
+
 <br>
+
+
+**`FullStack Developer`**
+
 
 ## 🎯 About Me
 
