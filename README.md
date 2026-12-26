@@ -52,7 +52,7 @@
 
 **`FullStack Developer`**
 
-I'm have a truly passion for technology and built things as a developer, combining stacks as C# and ASP.NET with HTML and CSS, I learn and experience in building Systems and Softwares not as only the coding, but the decisions about System Design and it's architecture.
+I'm have a truly passion for technology and built solutions as a developer, combining stacks as C# and ASP.NET with HTML and CSS, I learn and experience in building Systems and Softwares not as only the coding, but the decisions about System Design and it's architecture.
 <br>
 Nowadays I currently pursuing a degree in **Computing Science**, with work with MS365 and Cloud support and the time off keep learning more about all the cycle life of a Software as it **Design, Code and Deploy**, traveling between **Developing, Infrastructure and Devops**.
 
@@ -70,14 +70,17 @@ public class Developer
 
     public string[] Building => [ "Full Stack Projects","SQL & NoSQL Databases", "BI Dashboards" ];
 
-    public string[] Learning => ["Back-end","Front-end","Data Modeling & Database", "DevOps", "System Design" ];
+    public string[] Learning => ["Back-end","Front-end","Data Modeling & Database", "Cloud", "DevOps", "UI/UX Design", "System Design" ];
 
     public Dictionary<string, string[]> TechStack => new()
     {
+        ["OS"] = ["Windows", "PowerShell", "Linux", "Arch Linux", "Ubuntu", "Bash"],
+        ["Frontend"] = ["Markdown", "HTML", "CSS", "JavaScript", "Sass", "React", "Bootstrap"],
         ["Backend"] = ["C#", "Javascript", "Python", "PHP"],
-        ["Frontend"] = ["HTML", "CSS", "JavaScript", "React"],
         ["Database"] = ["Data Modeling (3NF)", "SQL", "MySQL", "PostgreSQL"],
-        ["DevOps"] = ["ASP.NET Core", "Django REST", "RabbitMQ", "OAuth 2.0", "JWT",  "Docker", "GitHub"]
+        ["Cloud"] = ["Azure", "Firebase"]
+        ["DevOps"] = ["ASP.NET Core", "OAuth 2.0", "JWT",  "Docker", "GitHub"]
+        ["UX/UI Design"] = ["Canva", "Figma"]
         ["System Design"] = ["C4 Model", "draw.io"]
         ["Frameworks & Libraries"] = ["ASP.NET Core","Laravel","Bootstrap","Materialize","Pandas"]
     };
@@ -91,12 +94,15 @@ public class Developer
 
 | Área | Ferramentas |
 | :-- | :-- |
-| **Back-end** |<img src="https://skillicons.dev/icons?i=cs,js,py,php,laravel&perline=20" /> |
-| **Front-end** |<img src="https://skillicons.dev/icons?i=react,js,html,css,bootstrap,&perline=20" /> |
-| **Python & Análise** | <img src="https://skillicons.dev/icons?i=windows,linux,arch,ubuntu,bash,powershell,dotnet,cs,react,js,py,php,html,css,bootstrap,laravel,mysql,postgres,git,github,azure,visualstudio,vscode,docker,npm,notion&perline=20" />|
-| **IA Aplicada** | ![RAG](https://img.shields.io/badge/RAG-6370EF?style=for-the-badge) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI-000000?style=for-the-badge) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white) |
-| **Cloud & Git** | ![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-F80000?style=for-the-badge) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) |
-| **Design & Front-end** | ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) |
+| **OS** | <img src="https://skillicons.dev/icons?i=windows,powershell,linux,arch,ubuntu,bash&perline=20" /> |
+| **Front-end** | <img src="https://skillicons.dev/icons?i=md,html,css,js,sass,react,bootstrap,wordpress&perline=20" /> |
+| **Database** | <img src="https://skillicons.dev/icons?i=mysql,sqlite,postgres&perline=20" /> |
+| **Cloud** | <img src="https://skillicons.dev/icons?i=azure,supabase,firebase&perline=20" /> |
+| **DevOps** | <img src="https://skillicons.dev/icons?i=dotnet,docker,githubactions,gitlab&perline=20" /> |
+| **UI/UX Design** | <img src="https://skillicons.dev/icons?i=figma&perline=20" /> |
+| **Frameworks & Libraries** | <img src="https://skillicons.dev/icons?i=dotnet,laravel,react,bootstrap,&perline=20" /> |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,npm,postman&perline=20" /> |
+| **IDE** | <img src="https://skillicons.dev/icons?i=visualstudio,vscode&perline=20" /> |
 
 <p align="center">
   
