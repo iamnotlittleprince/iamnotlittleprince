@@ -1,9 +1,14 @@
-# 🧑‍💻 Alexander Longo
+<p align="center">
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=1000&color=6370EF&center=true&vCenter=true&width=600&height=45&lines=Power+BI+%C2%B7+DAX+%C2%B7+SQL+%C2%B7+Python;Dados+brutos+%E2%86%92+KPIs+%E2%86%92+decis%C3%B5es;Dashboards+que+contam+hist%C3%B3rias;Explorando+IA+aplicada%3A+RAG+e+LLMs" alt="Power BI · DAX · SQL · Python | Dados brutos → KPIs → decisões | Dashboards que contam histórias | Explorando IA aplicada: RAG e LLMs" />
+</p>
+
 
 **`FullStack Developer`**
 
-<img width="1200" height="300" alt="GitHub noturno (faixa)" src="https://github.com/user-attachments/assets/3bdf9075-d744-48f6-bccb-97f1d9e6e30b" />
-&nbsp
+
 <p align="left">
     <a href="https://github.com/iamnotlittleprince">
         <img 
@@ -104,3 +109,8 @@ public class Developer
 
 <br>
 
+<h3 align="center">Languages and Activity</h3>
+
+<p align="center">
+  <img src="./stats.svg" width="100%" />
+</p>
