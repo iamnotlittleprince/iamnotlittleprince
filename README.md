@@ -51,9 +51,9 @@
 
 **`FullStack Developer`**
 
-I'm have a truly passion for technology and built solutions as a developer, combining stacks as C# and ASP.NET with HTML and CSS, I learn and experience in building Systems and Softwares not as only the coding, but the decisions about System Design and it's architecture.
-<br>
-Nowadays I currently pursuing a degree in **Computing Science**, with work with MS365 and Cloud support and the time off keep learning more about all the cycle life of a Software as it **Design, Code and Deploy**, traveling between **Developing, Infrastructure and Devops**.
+I'm truly passionate about technology and about building solutions as a developer, working with **C#** and **ASP.NET Core** along with **HTML** and **CSS** on the front-end. I'm learning and gaining experience in building software systems, not only through coding, but also through **system design** and **architecture** decisions, including messaging with **RabbitMQ** and secure authorization with **OAuth 2.0** and **JWT**.
+
+I'm currently pursuing a degree in Computer Science while working with **Microsoft 365** and **Cloud support**. In my free time, I keep learning about the whole software life cycle (**design, code and deployment**), moving between **development, infrastructure and DevOps**, using tools such as **Docker**, **Git** and **GitHub**.
 
 <br>
 
