@@ -3,10 +3,22 @@
   <img width="1200" height="300" alt="Banner de perfil do GitHub" src="https://github.com/user-attachments/assets/6798729f-ae46-4cb9-aaf6-a8b59915af58" />
 </p>
 
+<br>
+
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=1000&color=7fe3f0&center=true&vCenter=true&width=600&height=45&lines=Full+Stack+Developer;System+Design+%E2%86%92+Development;Deployment+%26+Maintenance;Infrastructure+%26+DevOps;AI-Assisted+Development" alt="Full Stack Developer | System Design → Development → Deployment & Maintenance | Infrastructure & DevOps | AI-Assisted Development" />
 </p>
 
+<br>
+
+<div align="center">
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-021325?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/Iamnotlittleprince/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-04385f?style=for-the-badge)](https://www.linkedin.com/in/alexander-longo-4149a5323/)
+[![Gmail](https://img.shields.io/badge/Gmail-18699e?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alexander.m.longo02@gmail.com)
+[![Outlook](https://img.shields.io/badge/Outlook-7fe3f0?style=for-the-badge)](mailto:alexander.longo@hotmail.com)
+
+</div>
 
 **`FullStack Developer`**
 
@@ -93,14 +105,6 @@ public class Developer
 </tr>
 </table>
 <br>
-
-## 📬 Connect With Me
-
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Iamnotlittleprince/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)]([https://linkedin.com/in/YOUR_LINKEDIN](https://www.linkedin.com/in/alexander-longo-4149a5323/))
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alexander.m.longo02@gmail.com)
-[![Outlook](https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge)](mailto:alexander.longo@hotmail.com)
-
 <br>
 
 ## 🛠️ Tech Stack
