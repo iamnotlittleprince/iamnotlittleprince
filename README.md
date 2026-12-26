@@ -128,7 +128,9 @@ public class Developer
 <br>
 
 **Alura:** | Trilha • Alura: Excel - 48h | Trilha • Alura: Praticando Excel - 24h | 
+<br>
 **Fundação Bradesco:** | Inclusividade | Trilha • Microsoft Word 2016 - Avançado | Trilha • Microsoft Excel 2016 - Avançado
+<br>
 **Cambridge University Press & Assessment :** | Michigan English Test |
 </details>
 
