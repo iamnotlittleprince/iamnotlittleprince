@@ -1,4 +1,3 @@
-
 <p align="center">
   <img width="1200" height="300" alt="Banner de perfil do GitHub" src="https://github.com/user-attachments/assets/6798729f-ae46-4cb9-aaf6-a8b59915af58" />
 </p>
@@ -163,7 +162,7 @@ const curiosities: Curiosities = {
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamnotlittleprince/iamnotlittleprince/output/snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iamnotlittleprince/iamnotlittleprince/output/snake.svg" />
-  <img alt="Animation of a snake running on a graphic of contributions on GitHub" src="https://raw.githubusercontent.com/iamnotlittleprince/iamnotlittleprince/output/snake.svg" />
+  <img alt="Snake animation over my GitHub contribution graph" src="https://raw.githubusercontent.com/iamnotlittleprince/iamnotlittleprince/output/snake.svg" width="100%" />
 </picture>
 
 <p align="center">
