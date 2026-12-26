@@ -115,26 +115,19 @@ public class Developer
   <img src="./stats.svg" width="100%" />
 </p>
 
-## 🏅 Certificação e formação
+## 🏅 Certification & Academic Background
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Oracle_Cloud_Infrastructure-AI_Foundations_Associate-F80000?style=for-the-badge&labelColor=312D2A" alt="Oracle Cloud Infrastructure AI Foundations Associate" />
-  <br>
-  <sub>Exame 1Z0-1122-26 · certificada em outubro de 2026</sub>
-</p>
+<br>
 
-- 🎓 **Tecnólogo em Data Science** · FIAP · 2025 – 2027 (em andamento)
-- 🎓 **Bacharel em Comunicação Social – Publicidade e Propaganda** · Universidade Presbiteriana Mackenzie · 2018 – 2022
-- 🎓 **Técnico em Informática para Internet** · Etec Poá · 2014 – 2015
+- 🎓 **Bachelor of Science in Computer Science** · Impacta · 2027 – 2030 (in progress)
+- 🎓 **High school diploma and technical degree in IT** · 2024 – 2026
+
+<br>
 
 <details>
 <summary><b>Cursos complementares</b></summary>
 <br>
 
-- **Alura:** Praticando SQL (consultas e operadores lógicos) · Modelagem de Banco de Dados Relacional · Python (primeiros passos, funções e estruturas de dados, APIs com Requests) · Streamlit: dashboard interativo · Flash Skills: RAG e Agentes de IA
-- **IBM / Coursera:** Introduction to Data Analytics · Excel Basics for Data Analysis
-- **Design e UX:** UX/UI: Fundamentos para o Design de Interface (USP / Coursera) · User Interface & Interaction (Senac)
-- **Em andamento (Alura):** Estatística com Python · PySpark e Databricks · Azure Data Lake · Arquiteturas RAG com LLMs · LangChain: Técnicas Avançadas de RAG
-
+**Alura:** | Trilha • Alura: Excel - 48h | Trilha • Alura: Praticando Excel - 24h  | 
 </details>
 
