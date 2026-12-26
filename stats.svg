@@ -42,7 +42,7 @@
 <text x="30" y="405" fill="#e6edf3" font-size="12" text-anchor="start">Repositories</text>
 <text x="30" y="440" fill="#5ad1f0" font-size="22" text-anchor="start">5</text>
 <text x="225" y="405" fill="#e6edf3" font-size="12" text-anchor="start">Commits in the last year</text>
-<text x="225" y="440" fill="#5ad1f0" font-size="22" text-anchor="start">67</text>
+<text x="225" y="440" fill="#5ad1f0" font-size="22" text-anchor="start">71</text>
 <text x="420" y="405" fill="#e6edf3" font-size="12" text-anchor="start">Pull requests</text>
 <text x="420" y="440" fill="#5ad1f0" font-size="22" text-anchor="start">0</text>
 <text x="615" y="405" fill="#e6edf3" font-size="12" text-anchor="start">Stars received</text>
