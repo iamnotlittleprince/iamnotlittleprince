@@ -1,9 +1,10 @@
+
 <p align="center">
   <img width="1200" height="300" alt="Banner de perfil do GitHub" src="https://github.com/user-attachments/assets/6798729f-ae46-4cb9-aaf6-a8b59915af58" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=1000&color=6370EF&center=true&vCenter=true&width=600&height=45&lines=Power+BI+%C2%B7+DAX+%C2%B7+SQL+%C2%B7+Python;Dados+brutos+%E2%86%92+KPIs+%E2%86%92+decis%C3%B5es;Dashboards+que+contam+hist%C3%B3rias;Explorando+IA+aplicada%3A+RAG+e+LLMs" alt="Power BI · DAX · SQL · Python | Dados brutos → KPIs → decisões | Dashboards que contam histórias | Explorando IA aplicada: RAG e LLMs" />
+  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=1000&color=6370EF&center=true&vCenter=true&width=600&height=45&lines=Full+Stack+Developer;System+Design+%E2%86%92+Development;Deployment+%26+Maintenance;Infrastructure+%26+DevOps;AI-Assisted+Development" alt="Full Stack Developer | System Design → Development → Deployment & Maintenance | Infrastructure & DevOps | AI-Assisted Development" />
 </p>
 
 
