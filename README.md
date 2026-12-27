@@ -51,7 +51,7 @@
 
 **`FullStack Developer`**
 
-I'm truly passionate about technology and about building solutions as a developer, working with **C#** and **ASP.NET Core** along with **HTML** and **CSS** on the front-end. I'm learning and gaining experience in building software systems, not only through coding, but also through **system design** and **architecture** decisions, including messaging with **RabbitMQ** and secure authorization with **OAuth 2.0** and **JWT**.
+I'm truly passionate about technology and about building solutions as a developer, working with **C#** and **ASP.NET Core**, **PHP** with **Laravel** also in Back-end, along with **HTML** and **CSS** on the front-end. I'm learning and gaining experience in building software systems, not only through coding, but also through **system design** and **architecture** decisions, including messaging with **RabbitMQ** and secure authorization with **OAuth 2.0** and **JWT**.
 
 I'm currently pursuing a degree in Computer Science while working with **Microsoft 365** and **Cloud support**. In my free time, I keep learning about the whole software life cycle (**design, code and deployment**), moving between **development, infrastructure and DevOps**, using tools such as **Docker**, **Git** and **GitHub**.
 
@@ -95,6 +95,7 @@ public class Developer
 | :-- | :-- |
 | **OS** | <img src="https://skillicons.dev/icons?i=windows,powershell,linux,arch,ubuntu,bash&perline=20" /> |
 | **Front-end** | <img src="https://skillicons.dev/icons?i=md,html,css,js,sass,react,bootstrap,wordpress&perline=20" /> |
+| **Back-end** | <img src="https://skillicons.dev/icons?i=dotnet,cs,js,php,py&perline=20" /> |
 | **Database** | <img src="https://skillicons.dev/icons?i=mysql,sqlite,postgres&perline=20" /> |
 | **Cloud** | <img src="https://skillicons.dev/icons?i=azure,supabase,firebase&perline=20" /> |
 | **DevOps** | <img src="https://skillicons.dev/icons?i=dotnet,docker,githubactions,gitlab&perline=20" /> |
